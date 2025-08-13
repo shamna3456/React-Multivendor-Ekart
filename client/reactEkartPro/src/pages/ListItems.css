@@ -1,0 +1,40 @@
+/* Scrollbar for horizontal subcategory */
+.horizontal-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.horizontal-scroll::-webkit-scrollbar-thumb {
+  background-color: #ffc107;
+  border-radius: 10px;
+}
+
+/* Subcategory image styling and hover effect */
+.subcategory-image {
+  height: 120px;
+  width: 100px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 3px solid #ffc107;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.subcategory-image:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 15px rgba(255, 193, 7, 0.6);
+}
+
+.subcard-hover:hover {
+  cursor: pointer;
+}
+
+/* Product card image hover effect */
+.product-image {
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.05);
+}
